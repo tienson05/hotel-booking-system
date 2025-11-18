@@ -1,0 +1,187 @@
+@charset "UTF-8";
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body & background */
+body {
+    background-color: #ffe6f0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #ff99cc, #ff66b3);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.1);
+}
+
+header h1 {
+    color: #fff;
+    font-size: 2em;
+    letter-spacing: 1px;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+header nav a:hover {
+    transform: scale(1.1);
+    color: #ffe6f0;
+}
+
+.banner-video {
+    position: relative;
+    width: 100%;
+    height: 500px; /* chiều cao banner */
+    overflow: hidden;
+}
+
+.banner-video video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;      /* chiếm hết chiều ngang */
+    height: 100%;     /* chiếm hết chiều cao container */
+    object-fit: cover; /* giữ tỉ lệ, crop nếu cần */
+}
+
+/* Banner overlay */
+.banner-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    padding: 0 20px;
+    max-width: 90%;
+    width: 100%;
+    pointer-events: none;
+    animation: fadeInOverlay 1.5s ease forwards;
+}
+
+/* Heading chính */
+.banner-overlay h2 {
+    font-size: 2.5em;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    line-height: 1.2;
+}
+
+/* Heading phụ */
+.banner-overlay h3 {
+    font-size: 1.5em;
+    font-weight: 500;
+    color: #ffe6f0;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.4);
+}
+
+/* Button overlay */
+.overlay-button {
+    display: inline-block;
+    background: linear-gradient(90deg, #ff66b3, #ff3399);
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    pointer-events: auto; /* cho phép click */
+}
+
+/* Chữ hồng cho PINK AURA */
+.banner-overlay .pink-text {
+    color: #ff66b3; /* màu hồng tươi, hợp tông website */
+}
+
+
+.overlay-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(255, 255, 255, 0.7);
+}
+
+/* Animation fade-in overlay */
+@keyframes fadeInOverlay {
+    0% { opacity: 0; transform: translate(-50%, -60%); }
+    100% { opacity: 1; transform: translate(-50%, -50%); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .banner-overlay h2 {
+        font-size: 1.8em;
+    }
+    .banner-overlay h3 {
+        font-size: 1.2em;
+    }
+    .overlay-button {
+        padding: 10px 20px;
+        font-size: 0.9em;
+    }
+}
+
+
+/* Content section */
+.content {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.content h2 {
+    color: #ff3399;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.content p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    background: linear-gradient(90deg, #ff66b3, #ff3399);
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+footer {
+    background-color: #ff66b3;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+}
